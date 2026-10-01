@@ -10,6 +10,7 @@ zstyle ':completion:*' menu select          # tab opens cmp menu
 zstyle ':completion:*' special-dirs true    # force . and .. to show in cmp menu
 zstyle ':completion:*' list-colors # ${(s.:.)LS_COLORS} ma=0\;33 # colorize cmp menu
 zstyle ':completion:*' squeeze-slashes false # explicit disable to allow /*/ expansion
+zstyle ':completion:*' matcher-list '' 'm:{a-zA-Z}={A-Za-z}' 'r:|[._-]=* r:|=*' 'l:|=* r:|=*'
 
 setopt append_history inc_append_history share_history # better history
 setopt auto_menu menu_complete
